@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhamad Reza Adityawarman — Design Engineer &amp; UI/UX Portfolio</title>
+  <meta name="description" content="12+ years UI/UX Designer, Design Engineer, and Shopify &amp; SaaS Specialist. Oversized editorial portfolio on Bone White canvas." />
+
+  <!-- Switzer (Fontshare) + Inter (Google Fonts fallback) strictly at weights 300 & 400 -->
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@300,400&display=swap" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400&display=swap" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Persistent Minimal Chrome (No Background Fill) -->
+  <header class="site-header">
+    <div class="header-left">
+      <a href="#top" class="logo-mark" aria-label="Muhamad Reza Home">MR</a>
+      <div class="header-eyebrow">
+        12+ YEARS UI/UX // DESIGN ENGINEER<br />
+        SHOPIFY &amp; SAAS PRODUCT SYSTEMS
+      </div>
+    </div>
+    <button type="button" class="pill-btn" id="menuOpenBtn" aria-expanded="false" aria-controls="menuDrawer">
+      Menu
+    </button>
+  </header>
+
+  <!-- Full-Screen Bone White Menu Overlay -->
+  <nav class="menu-drawer" id="menuDrawer" aria-label="Primary navigation" aria-hidden="true">
+    <div class="menu-drawer-top">
+      <div class="header-left">
+        <span class="logo-mark">MR</span>
+        <span class="eyebrow">NAVIGATION // INDEX</span>
+      </div>
+      <button type="button" class="pill-btn" id="menuCloseBtn">Close</button>
+    </div>
+
+    <ul class="menu-nav-list">
+      <li><a href="#works" class="menu-nav-link" data-menu-link><span class="num">01</span> Selected Works</a></li>
+      <li><a href="#archive" class="menu-nav-link" data-menu-link><span class="num">02</span> Case Study Index</a></li>
+      <li><a href="#capabilities" class="menu-nav-link" data-menu-link><span class="num">03</span> Capabilities &amp; Stack</a></li>
+      <li><a href="#contact" class="menu-nav-link" data-menu-link><span class="num">04</span> Contact &amp; Links</a></li>
+    </ul>
+
+    <div class="menu-drawer-footer">
+      <div>
+        <div class="eyebrow">Direct Contact</div>
+        <a href="mailto:reza@hoomix.me">reza@hoomix.me</a>
+      </div>
+      <div>
+        <div class="eyebrow">Upwork</div>
+        <a href="https://www.upwork.com/freelancers/~01526c07862648056e" target="_blank" rel="noopener noreferrer">View Freelancer Profile ↗</a>
+      </div>
+      <div>
+        <div class="eyebrow">Studio</div>
+        <a href="https://hoomix.me" target="_blank" rel="noopener noreferrer">hoomix.me ↗</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+    <!-- Hero Poster -->
+    <section class="hero-poster" aria-label="Introduction">
+      <div class="hero-meta-row">
+        <span class="eyebrow">MUHAMAD REZA ADITYAWARMAN — PORTFOLIO (2014–2026)</span>
+        <span class="pill-tag pill-tag--signal">UPWORK FREELANCER · AVAILABLE FOR WORK</span>
+      </div>
+
+      <h1 class="display-type hero-headline hero-sculptural">
+        MUHAMAD REZA<br />
+        ADITYAWARMAN
+      </h1>
+    </section>
+
+    <!-- Full-Bleed Editorial Hero Photograph -->
+    <section class="hero-image-band" aria-label="Studio Photography">
+      <img src="assets/hero-studio.jpg" alt="Design studio desk in warm morning sunlight with interface layouts and laptop" />
+      <div class="hero-image-scrim" aria-hidden="true"></div>
+      <div class="hero-band-overlay">
+        <div>
+          <div class="eyebrow">GARUT, INDONESIA · REMOTE GLOBAL (APAC / US / EU)</div>
+          <p class="heading-sm-type hero-band-statement">
+            Designing high-conversion SaaS interfaces, custom Shopify storefronts &amp; production UI systems.
+          </p>
+        </div>
+        <a href="#works" class="pill-btn">View Selected Works ↓</a>
+      </div>
+    </section>
+
+    <!-- Section 01: Selected Works (3-Column Sharp Grid + Carousel Controls) -->
+    <section id="works" class="editorial-section">
+      <div class="section-header-row">
+        <div class="section-title-block">
+          <div class="eyebrow">01 // SELECTED WORKS &amp; SHIPPED PRODUCTS</div>
+          <h2 class="heading-type">Products &amp; Systems Shipped</h2>
+        </div>
+
+        <div class="carousel-controls" aria-label="Cycle featured projects">
+          <button type="button" class="arrow-circle-btn" id="prevSetBtn" aria-label="Previous project set">←</button>
+          <button type="button" class="arrow-circle-btn" id="nextSetBtn" aria-label="Next project set">→</button>
+        </div>
+      </div>
+
+      <!-- Category Pill Filters -->
+      <div class="filter-row" role="tablist" aria-label="Filter projects by discipline">
+        <button type="button" class="pill-tag is-active" data-filter="all">All (6)</button>
+        <button type="button" class="pill-tag" data-filter="product">Product &amp; SaaS</button>
+        <button type="button" class="pill-tag" data-filter="shopify">Shopify &amp; E-Commerce</button>
+        <button type="button" class="pill-tag" data-filter="enterprise">Enterprise &amp; Case Studies</button>
+      </div>
+
+      <!-- 3-Column Project Grid -->
+      <div class="card-grid-3" id="projectGrid">
+        <!-- Card 1: Mint Wash Accent Card (never >1 per row) -->
+        <article class="project-card" data-category="product">
+          <div class="accent-card accent-card--mint">
+            <div>
+              <div class="project-card-media" style="margin-bottom: 24px;">
+                <img src="assets/work-ortua.jpg" alt="Warm caring hands holding a ceramic cup near a sunlit window" />
+              </div>
+              <div class="project-card-meta">
+                <span class="eyebrow" style="color: var(--color-ink-black);">2025–2026</span>
+                <span class="pill-tag pill-tag--signal">SHIPPED PRODUCT</span>
+              </div>
+              <h3 class="project-card-title">Ortua — Elderly Home-Care Platform</h3>
+              <p class="project-card-desc">
+                Offline-first Flutter Android app and React 19 TypeScript PWA for daily vital logs, medication alerts, shift checklists, and 1-click PDF doctor reports.
+              </p>
+            </div>
+            <div>
+              <div class="project-card-tags" style="margin-bottom: 16px;">
+                <span class="pill-tag" style="border-color: var(--color-ink-black);">DESIGN SYSTEM</span>
+                <span class="pill-tag" style="border-color: var(--color-ink-black);">REACT PWA</span>
+              </div>
+              <button type="button" class="pill-btn pill-btn-outline" data-case-id="ortua">Read Case Brief →</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: Forest Teal Framed Image -->
+        <article class="project-card" data-category="shopify">
+          <div class="project-card-media project-card-media--teal">
+            <img src="assets/work-modelcitizen.jpg" alt="Minimalist folded linen garments on raw travertine stone" />
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-meta">
+              <span class="eyebrow">SHOPIFY STOREFRONT</span>
+              <span class="eyebrow">E-COMMERCE</span>
+            </div>
+            <h3 class="project-card-title">Modelcitizen — Custom Shopify Store</h3>
+            <p class="project-card-desc">
+              End-to-end Shopify Liquid storefront design and conversion-focused product architecture crafted for effortless mobile checkout and editorial brand storytelling.
+            </p>
+            <div class="project-card-tags" style="margin-bottom: 16px;">
+              <span class="pill-tag">SHOPIFY LIQUID</span>
+              <span class="pill-tag">CRO UX</span>
+            </div>
+            <button type="button" class="pill-btn pill-btn-outline" data-case-id="modelcitizen">Read Case Brief →</button>
+          </div>
+        </article>
+
+        <!-- Card 3: Magenta Bloom Framed Image -->
+        <article class="project-card" data-category="product">
+          <div class="project-card-media project-card-media--magenta">
+            <img src="assets/work-saas.jpg" alt="Designer hands annotating interface wireframes beside a laptop" />
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-meta">
+              <span class="eyebrow">SAAS PRODUCT</span>
+              <span class="eyebrow">DESIGN THINKING</span>
+            </div>
+            <h3 class="project-card-title">Remote Team Collaboration SaaS</h3>
+            <p class="project-card-desc">
+              Web-based workspace platform designed through empathy mapping, persona validation, and modular dashboard workflows for distributed product teams.
+            </p>
+            <div class="project-card-tags" style="margin-bottom: 16px;">
+              <span class="pill-tag">SAAS DASHBOARD</span>
+              <span class="pill-tag">UX RESEARCH</span>
+            </div>
+            <button type="button" class="pill-btn pill-btn-outline" data-case-id="remote-saas">Read Case Brief →</button>
+          </div>
+        </article>
+
+        <!-- Card 4: Enterprise -->
+        <article class="project-card" data-category="enterprise">
+          <div class="project-card-media">
+            <img src="assets/hero-studio.jpg" alt="Enterprise workflow architecture and studio desk" />
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-meta">
+              <span class="eyebrow">ENTERPRISE MOBILE</span>
+              <span class="eyebrow">INTERNAL APP</span>
+            </div>
+            <h3 class="project-card-title">Samator Internal Enterprise App</h3>
+            <p class="project-card-desc">
+              Mapped field-team workflows, geolocation radius attendance checks, and internal booking systems into a clear, low-friction mobile employee tool.
+            </p>
+            <div class="project-card-tags" style="margin-bottom: 16px;">
+              <span class="pill-tag">MOBILE UX</span>
+              <span class="pill-tag">WORKFLOW</span>
+            </div>
+            <button type="button" class="pill-btn pill-btn-outline" data-case-id="samator">Read Case Brief →</button>
+          </div>
+        </article>
+
+        <!-- Card 5: Powder Blue Accent Card -->
+        <article class="project-card" data-category="shopify">
+          <div class="accent-card accent-card--blue">
+            <div>
+              <div class="project-card-meta">
+                <span class="eyebrow" style="color: var(--color-ink-black);">E-COMMERCE &amp; CRO</span>
+                <span class="eyebrow" style="color: var(--color-ink-black);">HOOMIX STUDIO</span>
+              </div>
+              <h3 class="project-card-title">Qloa, Enroll VIP &amp; Koiner</h3>
+              <p class="project-card-desc">
+                Series of high-converting e-commerce storefronts and focused SaaS/consumer landing pages built around clear value hierarchy and fast HTML/CSS execution.
+              </p>
+            </div>
+            <div>
+              <div class="project-card-tags" style="margin-bottom: 16px;">
+                <span class="pill-tag" style="border-color: var(--color-ink-black);">LANDING PAGES</span>
+                <span class="pill-tag" style="border-color: var(--color-ink-black);">HTML / CSS</span>
+              </div>
+              <button type="button" class="pill-btn pill-btn-outline" data-case-id="qloa">Read Case Brief →</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 6: Enterprise Case Study -->
+        <article class="project-card" data-category="enterprise">
+          <div class="project-card-media project-card-media--teal">
+            <img src="assets/work-saas.jpg" alt="UX research documentation and interface diagrams" />
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-meta">
+              <span class="eyebrow">UX CASE STUDIES</span>
+              <span class="eyebrow">MEDIUM</span>
+            </div>
+            <h3 class="project-card-title">Go-Parking &amp; Mandiri Online Redesign</h3>
+            <p class="project-card-desc">
+              Deep product teardowns tackling urban parking friction inside super-app ecosystems and simplifying core daily mobile banking flows.
+            </p>
+            <div class="project-card-tags" style="margin-bottom: 16px;">
+              <span class="pill-tag">PRODUCT TEARDOWN</span>
+              <span class="pill-tag">FINTECH UX</span>
+            </div>
+            <button type="button" class="pill-btn pill-btn-outline" data-case-id="teardowns">Read Case Brief →</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 02: Inverted Navy Ink Featured Band (#101731) -->
+    <section id="archive" class="navy-feature-band" aria-label="Case study index and capabilities">
+      <div class="eyebrow">02 // COMPLETE CASE STUDY &amp; PRODUCT INDEX</div>
+      <h2 class="heading-sm-type navy-statement">
+        12 years turning ambiguous product requirements into calm, conversion-driven interfaces — executed across Figma, HTML5, CSS3, Shopify Liquid, WordPress &amp; React.
+      </h2>
+
+      <ul class="archive-index-list">
+        <li class="archive-index-item">
+          <span class="archive-year">2025–2026</span>
+          <span class="archive-title">Ortua CareRecord (Flutter &amp; React PWA)</span>
+          <span class="archive-desc">Offline-first elderly care log, semantic vital tokens &amp; PDF export</span>
+          <a href="#works" class="archive-link" data-case-id="ortua">Inspect Brief ↗</a>
+        </li>
+        <li class="archive-index-item">
+          <span class="archive-year">2024</span>
+          <span class="archive-title">Modelcitizen &amp; Qloa E-Commerce</span>
+          <span class="archive-desc">Custom Shopify Liquid architecture &amp; conversion optimization</span>
+          <a href="https://hoomix.me" target="_blank" rel="noopener noreferrer" class="archive-link">Hoomix.me ↗</a>
+        </li>
+        <li class="archive-index-item">
+          <span class="archive-year">2023</span>
+          <span class="archive-title">Samator Internal App &amp; Kasira</span>
+          <span class="archive-desc">Enterprise attendance geolocation, internal booking &amp; POS tools</span>
+          <a href="https://medium.com/@muhamadrezaadityawarman" target="_blank" rel="noopener noreferrer" class="archive-link">Medium ↗</a>
+        </li>
+        <li class="archive-index-item">
+          <span class="archive-year">2022–2023</span>
+          <span class="archive-title">Sejasa B2C Marketplace &amp; Recommend.my</span>
+          <span class="archive-desc">On-demand service homepage redesign &amp; high-intent landing flows</span>
+          <a href="https://medium.com/@muhamadrezaadityawarman" target="_blank" rel="noopener noreferrer" class="archive-link">Read Study ↗</a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Section 03: Capabilities, Credentials & Candy Pink Pop -->
+    <section id="capabilities" class="editorial-section">
+      <div class="section-header-row">
+        <div class="section-title-block">
+          <div class="eyebrow">03 // DISCIPLINE &amp; CREDENTIALS</div>
+          <h2 class="heading-type">Design Judgment Meets Front-End Execution</h2>
+        </div>
+      </div>
+
+      <div class="capabilities-grid">
+        <div class="capability-col">
+          <div class="eyebrow">Experience &amp; Platforms</div>
+          <h3 class="subheading-type" style="margin-top: 8px;">12+ Years Global Delivery</h3>
+          <ul class="capability-list">
+            <li>Lead UI/UX Designer &amp; Founder at Hoomix Studio</li>
+            <li>10+ years serving international SaaS &amp; e-commerce founders on Upwork</li>
+            <li>End-to-end discovery: empathy mapping, user flows, prototyping &amp; handoff</li>
+            <li>Remote collaboration across APAC, US &amp; European time zones</li>
+          </ul>
+        </div>
+
+        <div class="capability-col capability-col--pink">
+          <div class="eyebrow" style="color: var(--color-ink-black);">Published Writing &amp; Showcases</div>
+          <h3 class="subheading-type" style="margin-top: 8px;">Documented Thinking</h3>
+          <ul class="capability-list">
+            <li><a href="https://medium.com/@muhamadrezaadityawarman" target="_blank" rel="noopener noreferrer">Medium — UX Case Studies ↗</a></li>
+            <li><a href="https://dribbble.com/Muh-Reza" target="_blank" rel="noopener noreferrer">Dribbble — Interface Explorations ↗</a></li>
+            <li><a href="https://www.behance.net/m-reza" target="_blank" rel="noopener noreferrer">Behance — Visual Case Studies ↗</a></li>
+            <li><a href="https://www.upwork.com/freelancers/~01526c07862648056e" target="_blank" rel="noopener noreferrer">Upwork — Freelancer Profile ↗</a></li>
+          </ul>
+        </div>
+
+        <div class="capability-col">
+          <div class="eyebrow">Technical Stack</div>
+          <h3 class="subheading-type" style="margin-top: 8px;">From Tokens to Production</h3>
+          <ul class="capability-list">
+            <li>Design Systems &amp; Figma Variables / Token Architecture</li>
+            <li>Semantic HTML5, Modern CSS3, Responsive Grid &amp; Micro-interactions</li>
+            <li>Custom Shopify Liquid Storefronts &amp; WordPress Themes</li>
+            <li>Transitioning into React, TypeScript &amp; Motion UI Engineering</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Full-Bleed Bone White Footer -->
+  <footer id="contact" class="site-footer">
+    <div class="footer-top">
+      <div>
+        <div class="eyebrow" style="margin-bottom: 16px;">04 // AVAILABLE FOR DESIGN ENGINEERING, SHOPIFY &amp; PRODUCT UX</div>
+        <h2 class="heading-type">Let's build something clear and durable.</h2>
+      </div>
+      <a href="mailto:reza@hoomix.me" class="pill-btn">Email reza@hoomix.me →</a>
+    </div>
+
+    <div class="footer-columns">
+      <div>
+        <div class="eyebrow">Direct</div>
+        <ul class="footer-links">
+          <li><a href="mailto:reza@hoomix.me">reza@hoomix.me</a></li>
+          <li>Garut, West Java, Indonesia</li>
+          <li>Remote Worldwide (UTC+7)</li>
+        </ul>
+      </div>
+      <div>
+        <div class="eyebrow">Hire &amp; Studio</div>
+        <ul class="footer-links">
+          <li><a href="https://www.upwork.com/freelancers/~01526c07862648056e" target="_blank" rel="noopener noreferrer">Upwork Profile ↗</a></li>
+          <li><a href="https://hoomix.me" target="_blank" rel="noopener noreferrer">Hoomix.me ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="eyebrow">Portfolios</div>
+        <ul class="footer-links">
+          <li><a href="https://dribbble.com/Muh-Reza" target="_blank" rel="noopener noreferrer">Dribbble ↗</a></li>
+          <li><a href="https://www.behance.net/m-reza" target="_blank" rel="noopener noreferrer">Behance ↗</a></li>
+          <li><a href="https://medium.com/@muhamadrezaadityawarman" target="_blank" rel="noopener noreferrer">Medium ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="eyebrow">Style System</div>
+        <ul class="footer-links">
+          <li>Bone White (#fffef7) Paper Canvas</li>
+          <li>Switzer Weight 300 Editorial Scale</li>
+          <li><a href="styles.md">View styles.md Specification</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Muhamad Reza Adityawarman. All rights reserved.</span>
+      <span>Built with semantic HTML, CSS custom properties &amp; zero box-shadows.</span>
+    </div>
+  </footer>
+
+  <!-- Sharp 0px Case Study Brief Modal -->
+  <div class="case-modal" id="caseModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="case-modal-panel">
+      <div class="case-modal-header">
+        <div>
+          <div class="eyebrow" id="modalEyebrow">CASE BRIEF</div>
+          <h3 class="heading-sm-type" id="modalTitle" style="margin-top: 8px;">Project Title</h3>
+        </div>
+        <button type="button" class="pill-btn" id="modalCloseBtn">Close</button>
+      </div>
+      <p id="modalSummary" style="margin-bottom: 24px; color: var(--color-graphite);"></p>
+      <div class="modal-columns">
+        <div class="capability-col">
+          <div class="eyebrow">Problem &amp; Context</div>
+          <p id="modalProblem" style="font-size: var(--text-body-sm); margin-top: 8px;"></p>
+        </div>
+        <div class="capability-col">
+          <div class="eyebrow">Execution &amp; Stack</div>
+          <p id="modalExecution" style="font-size: var(--text-body-sm); margin-top: 8px;"></p>
+        </div>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; border-top: 1px solid var(--color-ash); padding-top: 16px;">
+        <div class="project-card-tags" id="modalTags"></div>
+        <a id="modalLink" href="https://hoomix.me" target="_blank" rel="noopener noreferrer" class="pill-btn">Open Live Reference ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
